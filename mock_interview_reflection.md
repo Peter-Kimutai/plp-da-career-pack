@@ -1,0 +1,1 @@
+I was interviewed by Enock Baraka on 12th December 2026. The interview went well more so on answering the questions but I'll improve well on not being technical and for a concrete practice plan would prepare more on the areas to be interviewed.
